@@ -1,13 +1,43 @@
-### Olá! Eu sou o Victor👋
+### Olá, eu sou o Victor Hugo 👋
+
+Desenvolvedor de software com foco em **C#/.NET** e **Java (Spring Boot)**, atuando na construção de APIs REST, integrações de sistemas e aplicações voltadas a ambientes produtivos. Também atuo como **Analista de Soluções N2 (Torre Microsoft)**, o que traz uma visão prática forte de troubleshooting, estabilidade, governança de acessos e infraestrutura.
+
+Formado em **Segurança da Informação (FATEC Araraquara)** e Técnico em Mecatrônica (ETEC).
 
 ---
 
-🚀 **Sobre Mim:**
-Sou Desenvolvedor de Software e atuo como freelancer por meio de empresa própria, desenvolvendo soluções personalizadas para empresas e profissionais. Tenho experiência no desenvolvimento de aplicações web, APIs e sistemas corporativos utilizando C#, .NET, Java e React, participando de todas as etapas do ciclo de desenvolvimento, desde o levantamento de requisitos até a implementação e manutenção.
-Possuo conhecimento em arquitetura de software, integração de sistemas, bancos de dados e boas práticas de desenvolvimento, sempre buscando criar aplicações escaláveis, performáticas e alinhadas às necessidades do negócio.
+### 🚀 Projeto em Destaque
 
-Complementando minha experiência como desenvolvedor, também atuo como Analista de Soluções em ambiente corporativo, com foco em observabilidade, monitoramento e sustentação de sistemas críticos. Tenho experiência com Control-M, Zabbix e OpMon, além de validação de backups, acompanhamento de rotinas operacionais, Active Directory, Exchange e suporte à infraestrutura de TI.
+* **ERP Comercial em Produção (C#/.NET & Firebird)**
+  Sistema completo para gestão de lanchonetes e restaurantes, em operação real.
+  * **Core:** Fluxo de caixa, controle de funcionários e gestão de pedidos em tempo real.
+  * **Integrações:** API REST do **iFood**, emissão fiscal **SEFAZ (NFC-e)** e consulta de endereços/fretes via **Correios**.
+  * **Foco técnico:** Integridade transacional, tratamento de erros de API e suporte contínuo ao ambiente produtivo.
 
+---
+
+### 🛠️ Stack e Ferramentas
+
+* **Backend & Desktop:** C#, .NET, Java, Spring Boot, JPA/Hibernate, Spring Security, JWT, Go (Golang)
+* **Frontend:** React, TypeScript
+* **Bancos de Dados:** SQL, Firebird, MySQL, PL/SQL, MongoDB
+* **Mensageria, Testes & DevOps:** RabbitMQ, Docker, JUnit, Git/GitHub
+* **Infraestrutura & Observabilidade:** Windows Server, Active Directory, Exchange, VMware vCenter, Hyper-V, Patch Management, Cofre de Acessos (PAM), Scripts Shell, Zabbix, Grafana, OpMon, Control-M, IBM Connect
+
+---
+
+### 📂 O que você encontra por aqui
+
+* **Gerenciador de Mercadorias (Java / Spring Boot):** API REST com autenticação/autorização via Spring Security + JWT e persistência com JPA/Hibernate.
+* **APIs e estudos aplicados:** Projetos com .NET, containerização com Docker, mensageria com RabbitMQ e testes automatizados com JUnit.
+
+---
+
+### 📫 Contato
+
+* **LinkedIn:** [linkedin.com/in/victor-oliveira2817](https://www.linkedin.com/in/victor-oliveira2817/)
+* **E-mail:** victoroliveira.hug@gmail.com
+* **Localização:** Araraquara, SP — Brasil
 
 ---
 
